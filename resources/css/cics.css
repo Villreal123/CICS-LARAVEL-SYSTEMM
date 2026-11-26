@@ -1,0 +1,453 @@
+.cics-app {
+    --navy: #12305a;
+    --blue: #2459a9;
+    --light-blue: #edf4ff;
+    --ink: #1d2939;
+    --muted: #667085;
+    --line: #e4eaf2;
+    --background: #f5f7fb;
+
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    background: var(--background);
+}
+
+.cics-app *,
+.cics-app *::before,
+.cics-app *::after {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+.cics-app .topbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px 5%;
+    color: white;
+    background: linear-gradient(115deg, #10284b, #2459a9);
+}
+
+.cics-app .brand-mark {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 58px;
+    height: 58px;
+    border: 2px solid white;
+    border-radius: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cics-app .topbar h1 {
+    margin: 0 0 5px;
+    font-size: clamp(17px, 2.2vw, 24px);
+}
+
+.cics-app .topbar p {
+    margin: 0;
+    color: #d9e7ff;
+    font-size: 14px;
+}
+
+/* MAIN CONTENT */
+.cics-app .container {
+    width: min(1180px, 92%);
+    margin: 30px auto;
+}
+
+.cics-app .welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+    border: 1px solid #dce7f7;
+    border-radius: 18px;
+    background: var(--light-blue);
+}
+
+.cics-app .eyebrow {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.cics-app .welcome h2 {
+    margin: 8px 0;
+    font-size: clamp(23px, 3vw, 32px);
+}
+
+.cics-app .muted {
+    margin: 5px 0 0;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.cics-app .welcome-icon {
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 20px;
+    background: white;
+    color: var(--blue);
+    font-size: 42px;
+}
+
+/* PANELS */
+.cics-app .panel {
+    padding: 26px;
+    margin-bottom: 22px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 5px 18px rgba(24, 49, 83, 0.04);
+}
+
+.cics-app .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.cics-app .section-heading h2 {
+    margin: 0;
+    font-size: 21px;
+}
+
+.cics-app .tag {
+    padding: 8px 12px;
+    border-radius: 30px;
+    color: var(--blue);
+    background: var(--light-blue);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* FORM */
+.cics-app .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.cics-app label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.cics-app input,
+.cics-app textarea,
+.cics-app select {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #d5dce7;
+    border-radius: 9px;
+    outline: none;
+    background: white;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.cics-app input:focus,
+.cics-app textarea:focus,
+.cics-app select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(36, 89, 169, 0.12);
+}
+
+.cics-app textarea {
+    resize: vertical;
+}
+
+.cics-app .full {
+    grid-column: 1 / -1;
+}
+
+.cics-app .form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* BUTTONS */
+.cics-app .btn {
+    padding: 12px 17px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.15s ease;
+}
+
+.cics-app .btn:hover {
+    transform: translateY(-1px);
+}
+
+.cics-app .primary {
+    color: white;
+    background: var(--blue);
+}
+
+.cics-app .primary:hover {
+    background: var(--navy);
+}
+
+.cics-app .secondary {
+    color: var(--navy);
+    background: #edf0f5;
+}
+
+.cics-app .hidden {
+    display: none !important;
+}
+
+/* APPOINTMENT RECORDS */
+.cics-app .list-heading {
+    margin-bottom: 18px;
+}
+
+.cics-app .count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 76px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: var(--light-blue);
+    color: var(--blue);
+}
+
+.cics-app .count span {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.cics-app .count small {
+    font-size: 11px;
+}
+
+.cics-app .toolbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.cics-app .toolbar input {
+    flex: 1;
+}
+
+.cics-app .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.cics-app table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 13px;
+}
+
+.cics-app thead {
+    background: #f7f9fc;
+}
+
+.cics-app th,
+.cics-app td {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+.cics-app th {
+    color: #526176;
+    font-size: 11px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.cics-app td strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.cics-app .subtext {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.cics-app .action-cell {
+    white-space: nowrap;
+}
+
+.cics-app .action-btn {
+    padding: 7px 9px;
+    margin: 2px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.cics-app .edit-btn {
+    color: #2459a9;
+    background: #eaf2ff;
+}
+
+.cics-app .delete-btn {
+    color: #b42318;
+    background: #fff0ee;
+}
+
+.cics-app .empty {
+    padding: 22px 10px 5px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 13px;
+}
+
+/* STATUS */
+.cics-app .badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.cics-app .badge-pending {
+    color: #93370d;
+    background: #fef0c7;
+}
+
+.cics-app .badge-confirmed {
+    color: #175cd3;
+    background: #d1e9ff;
+}
+
+.cics-app .badge-completed {
+    color: #067647;
+    background: #d3f8df;
+}
+
+.cics-app .badge-cancelled {
+    color: #b42318;
+    background: #fee4e2;
+}
+
+.cics-app .status-select {
+    display: block;
+    margin-top: 6px;
+    padding: 5px 7px;
+    font-size: 12px;
+}
+
+/* ERRORS AND FOOTER */
+.cics-app .field-error {
+    color: #b42318;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.cics-app input.invalid,
+.cics-app textarea.invalid {
+    border-color: #b42318;
+}
+
+.cics-app .alert {
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border: 1px solid #f7c9c3;
+    border-radius: 9px;
+    color: #b42318;
+    background: #fff0ee;
+    font-size: 13px;
+}
+
+.cics-app .toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 10;
+    padding: 13px 18px;
+    border-radius: 10px;
+    color: white;
+    background: var(--navy);
+    font-size: 13px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.cics-app .toast.error {
+    background: #b42318;
+}
+
+.cics-app .footnote {
+    padding: 5px 0 20px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .cics-app .topbar {
+        padding: 18px 4%;
+    }
+
+    .cics-app .brand-mark {
+        width: 48px;
+        height: 48px;
+        font-size: 12px;
+    }
+
+    .cics-app .container {
+        width: 94%;
+        margin-top: 18px;
+    }
+
+    .cics-app .welcome,
+    .cics-app .panel {
+        padding: 20px;
+    }
+
+    .cics-app .welcome-icon {
+        display: none;
+    }
+
+    .cics-app .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cics-app .full {
+        grid-column: auto;
+    }
+
+    .cics-app .section-heading {
+        align-items: flex-start;
+    }
+
+    .cics-app .tag {
+        display: none;
+    }
+
+    .cics-app .toolbar {
+        flex-direction: column;
+    }
+}
